@@ -440,7 +440,10 @@
       "Map My Integration Opportunity": "Petakan Peluang Integrasi Saya",
       "Connect what your business already uses": "Sambungkan apa yang perniagaan anda sudah gunakan",
       "Turn disconnected systems into one working operation.": "Jadikan sistem yang terpisah sebagai satu operasi yang berjalan lancar.",
-      "Tell us which systems need to exchange information and where the current process breaks down. We will help define a practical next step.": "Beritahu kami sistem mana yang perlu bertukar maklumat dan di mana proses semasa tersekat. Kami akan membantu menentukan langkah seterusnya yang praktikal."
+      "Tell us which systems need to exchange information and where the current process breaks down. We will help define a practical next step.": "Beritahu kami sistem mana yang perlu bertukar maklumat dan di mana proses semasa tersekat. Kami akan membantu menentukan langkah seterusnya yang praktikal.",
+      "Home": "Laman Utama",
+      "Solutions": "Penyelesaian",
+      "System Integration": "Integrasi Sistem"
     },
     "zh": {
       "Integration &amp; Data Engineering": "集成与数据工程",
@@ -498,7 +501,10 @@
       "Map My Integration Opportunity": "梳理我的集成机会",
       "Connect what your business already uses": "连接您业务中已在使用的系统",
       "Turn disconnected systems into one working operation.": "把互不相通的系统整合成一个顺畅运转的整体。",
-      "Tell us which systems need to exchange information and where the current process breaks down. We will help define a practical next step.": "告诉我们哪些系统需要交换信息，以及当前流程在哪里卡住。我们会帮您明确一个务实的下一步。"
+      "Tell us which systems need to exchange information and where the current process breaks down. We will help define a practical next step.": "告诉我们哪些系统需要交换信息，以及当前流程在哪里卡住。我们会帮您明确一个务实的下一步。",
+      "Home": "首页",
+      "Solutions": "解决方案",
+      "System Integration": "系统集成"
     }
   },
   "solutions/integrations.html": {
@@ -642,7 +648,11 @@
       "Monitor the result and extend it when the value is proven.": "Pantau hasilnya dan kembangkan apabila nilainya terbukti.",
       "Start with the repeated work": "Mulakan dengan kerja berulang",
       "Which process is costing your team time?": "Proses mana yang menggunakan masa pasukan anda?",
-      "Tell us which systems your team uses and what information they currently move manually. We will help identify a practical first integration.": "Beritahu kami sistem yang digunakan oleh pasukan anda dan maklumat yang kini dipindahkan secara manual. Kami akan membantu mengenal pasti integrasi pertama yang praktikal."
+      "Tell us which systems your team uses and what information they currently move manually. We will help identify a practical first integration.": "Beritahu kami sistem yang digunakan oleh pasukan anda dan maklumat yang kini dipindahkan secara manual. Kami akan membantu mengenal pasti integrasi pertama yang praktikal.",
+      "Home": "Laman Utama",
+      "Solutions": "Penyelesaian",
+      "Integrations": "Integrasi",
+      "What we connect": "Apa yang kami sambung"
     },
     "zh": {
       "Proven Integration Experience": "经过验证的集成经验",
@@ -784,7 +794,11 @@
       "Monitor the result and extend it when the value is proven.": "监测结果，并在价值得到验证后扩展。",
       "Start with the repeated work": "从重复工作开始",
       "Which process is costing your team time?": "哪个流程正在消耗团队时间？",
-      "Tell us which systems your team uses and what information they currently move manually. We will help identify a practical first integration.": "告诉我们团队正在使用哪些系统，以及目前手工传递哪些信息。我们会帮助确定一个实际可行的首个集成。"
+      "Tell us which systems your team uses and what information they currently move manually. We will help identify a practical first integration.": "告诉我们团队正在使用哪些系统，以及目前手工传递哪些信息。我们会帮助确定一个实际可行的首个集成。",
+      "Home": "首页",
+      "Solutions": "解决方案",
+      "Integrations": "集成",
+      "What we connect": "我们连接什么"
     }
   },
   "contact.html": {
