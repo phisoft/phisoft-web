@@ -40,8 +40,12 @@ function sectionFor(route) {
   if (['engineering-partnership.html', 'project-engineering.html', 'specialist-engineering.html', 'application-maintenance.html', 'innovation-rd.html'].includes(local)) return 'PARTNER';
   // Solutions
   if (local === 'case-studies.html' || local === 'solutions.html' || local.startsWith('solutions/')) return 'SOLUTIONS';
+  // Products
+  if (local === 'solutions/platforms.html') return 'PRODUCTS';
+  // Insights
+  if (local === 'insights.html' || local.startsWith('insights/')) return 'INSIGHTS';
   // Company
-  if (['about.html', 'engineering-team.html', 'careers.html', 'insights.html', 'ai-lab.html'].includes(local) || local.startsWith('insights/')) return 'COMPANY';
+  if (['about.html', 'engineering-team.html', 'careers.html', 'ai-lab.html'].includes(local)) return 'COMPANY';
   // Legacy capability sub-pages keep the Capabilities active state
   if (['custom-software.html', 'legacy-modernisation.html', 'product-development.html', 'ai-agents.html', 'ai-analytics.html', 'ai-automation.html', 'ai-document-intelligence.html', 'ai-evaluation.html', 'ai-infrastructure.html', 'ai-knowledge.html', 'ai-operations.html', 'ai-systems-assessment.html', 'private-ai.html', 'edge-ai.html'].includes(local)) return 'CAP';
   return '';
@@ -81,7 +85,7 @@ for (const path of pages) {
   const { header: headerTemplate, footer: footerTemplate } = templates[lang];
 
   let header = headerTemplate.replaceAll('{{ROOT}}', assetRoot).replaceAll('{{PAGE}}', pageRoot);
-  for (const section of ['CAP', 'PARTNER', 'SOLUTIONS', 'COMPANY']) {
+  for (const section of ['CAP', 'PARTNER', 'SOLUTIONS', 'COMPANY', 'INSIGHTS', 'PRODUCTS']) {
     header = header.replaceAll(`{{${section}_ACTIVE}}`, active === section ? ' active' : '');
     header = header.replaceAll(`{{${section}_CURRENT}}`, active === section ? ' aria-current="page"' : '');
   }
