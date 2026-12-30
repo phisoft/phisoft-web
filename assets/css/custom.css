@@ -7100,3 +7100,19 @@ body.contact-page .contact-hero .ai-page-lead {
     }
     .integration-map__core small { color: var(--ui-on-dark-muted) !important; }
 }
+
+/* Logo marks use transparent backgrounds; white monochrome on dark surfaces. */
+.ai-site-header .navbar-brand,
+.footer-wordmark {
+    background: transparent !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+}
+.footer-wordmark img {
+    filter: brightness(0) invert(1);
+}
+@media (prefers-color-scheme: dark) {
+    .ai-site-header .navbar-brand img {
+        filter: brightness(0) invert(1);
+    }
+}
