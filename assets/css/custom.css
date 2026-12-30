@@ -7116,3 +7116,13 @@ body.contact-page .contact-hero .ai-page-lead {
         filter: brightness(0) invert(1);
     }
 }
+
+/* Remove remaining gradient backgrounds on card elements. */
+.insights-library .insight-card--featured::after {
+    background: var(--ui-teal) !important;
+    background-image: none !important;
+}
+.insight-article main .mt-5.p-4 {
+    background: var(--ui-ink-soft) !important;
+    background-image: none !important;
+}
