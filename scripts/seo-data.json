@@ -1,19 +1,19 @@
 {
-  "_comment": "Single source of truth for per-page SEO metadata. Keyed by English-relative page path. Owned by scripts/seo.mjs which applies it to every language. Positioning: current SME-first voice (websites, mobile apps, practical AI), with technical keywords retained on capability pages. Keep titles under ~60 chars and descriptions under ~155.",
+  "_comment": "Single source of truth for per-page SEO metadata. Keyed by English-relative page path. Owned by scripts/seo.mjs which applies it to every language. Positioning: AI-ready business systems partner for organisations with existing systems and IT teams. Keep titles under ~60 chars and descriptions under ~155.",
   "index.html": {
-    "en": { "t": "Websites, Mobile Apps & AI for Malaysian Business | Phisoft", "d": "Phisoft builds websites, mobile apps and practical AI that help Malaysian businesses earn more enquiries, cut manual work and run better." },
-    "ms": { "t": "Laman Web, Apl Mudah Alih & AI Malaysia | Phisoft", "d": "Phisoft membina laman web, aplikasi mudah alih dan AI praktikal untuk membantu perniagaan Malaysia mendapat lebih banyak pertanyaan." },
-    "zh": { "t": "网站、移动应用与 AI 解决方案 马来西亚 | Phisoft", "d": "Phisoft 为马来西亚企业打造网站、移动应用与实用 AI，助您获得更多询盘、减少重复工作。" }
+    "en": { "t": "AI-Ready Business Systems Partner in Malaysia | Phisoft", "d": "Phisoft connects ERP, accounting, payment and legacy systems, automates manual work and deploys production AI — an engineering partner from Sabah." },
+    "ms": { "t": "Rakan Sistem Perniagaan Sedia AI di Malaysia | Phisoft", "d": "Phisoft menyambungkan ERP, perakaunan, pembayaran dan sistem legacy, mengautomasikan kerja manual dan melaksanakan AI produksi — rakan kejuruteraan dari Sabah." },
+    "zh": { "t": "马来西亚 AI 就绪业务系统伙伴 | Phisoft", "d": "Phisoft 连接 ERP、会计、支付与遗留系统，自动化人工流程并落地生产级 AI——来自沙巴的工程伙伴。" }
   },
   "about.html": {
-    "en": { "t": "About Phisoft | Product Development Partner in Sabah", "d": "Phisoft is a Kota Kinabalu software company building websites, apps and AI for Malaysian businesses on practical, accountable delivery." },
-    "ms": { "t": "Tentang Phisoft | Rakan Pembangunan Produk di Sabah", "d": "Phisoft ialah syarikat perisian di Kota Kinabalu yang membina laman web, aplikasi dan AI untuk perniagaan Malaysia." },
-    "zh": { "t": "关于 Phisoft | 沙巴产品开发伙伴", "d": "Phisoft 是一家位于亚庇的软件公司，为马来西亚企业打造网站、应用与 AI。" }
+    "en": { "t": "About Phisoft | AI-Ready Engineering Partner in Sabah", "d": "Phisoft is a Kota Kinabalu engineering partner helping Malaysian organisations connect, automate and modernise existing business systems." },
+    "ms": { "t": "Tentang Phisoft | Rakan Kejuruteraan Sedia AI di Sabah", "d": "Phisoft ialah rakan kejuruteraan di Kota Kinabalu yang membantu organisasi Malaysia menyambung, mengautomasikan dan memodenkan sistem perniagaan sedia ada." },
+    "zh": { "t": "关于 Phisoft | 沙巴 AI 就绪工程伙伴", "d": "Phisoft 是位于亚庇的工程伙伴，帮助马来西亚机构连接、自动化并现代化现有业务系统。" }
   },
   "contact.html": {
-    "en": { "t": "Talk to Phisoft | Websites, Apps & AI in Sabah", "d": "Tell us what your business needs to improve. Phisoft helps with websites, mobile apps, AI and the systems behind them." },
-    "ms": { "t": "Hubungi Phisoft | Laman Web, Apl & AI di Sabah", "d": "Beritahu kami apa yang perlu diperbaiki dalam perniagaan anda. Phisoft membantu dari segi laman web, aplikasi dan AI." },
-    "zh": { "t": "联系 Phisoft | 沙巴网站、应用与 AI 伙伴", "d": "告诉我们您的业务需要改进什么。Phisoft 在网站、移动应用与 AI 方面提供帮助。" }
+    "en": { "t": "Talk to Phisoft | Review Your Systems | Sabah & Malaysia", "d": "Tell us what is slow, manual or disconnected. Phisoft helps Malaysian organisations connect systems, automate work and deploy production AI." },
+    "ms": { "t": "Hubungi Phisoft | Semak Sistem Anda | Sabah & Malaysia", "d": "Beritahu kami apa yang lambat, manual atau tidak bersambung. Phisoft membantu organisasi Malaysia menyambung sistem, mengautomasikan kerja dan melaksanakan AI produksi." },
+    "zh": { "t": "联系 Phisoft | 评估您的系统 | 沙巴与马来西亚", "d": "告诉我们哪些环节缓慢、依赖人工或彼此脱节。Phisoft 帮助马来西亚机构连接系统、自动化流程并落地生产级 AI。" }
   },
   "software.html": {
     "en": { "t": "Business Software Built Around How You Work | Phisoft", "d": "Custom business software, ERP, CRM and portals built around your workflows by Phisoft's engineering team in Kota Kinabalu, Sabah." },
@@ -76,9 +76,9 @@
     "zh": { "t": "销售、支付与会计自动化 | Phisoft 马来西亚", "d": "连接销售、支付、库存、电子发票与会计系统，避免重复录入并更快获得准确的信息。" }
   },
   "solutions/platforms.html": {
-    "en": { "t": "Our Products | Software Built by Phisoft", "d": "Products drawn from real client delivery — FeeCollec, QueueBos, 8planner, Assetsware, Dentallink and ComplainBos." },
-    "ms": { "t": "Produk Kami | Perisian Dibina oleh Phisoft", "d": "Produk daripada projek pelanggan sebenar — FeeCollec, QueueBos, 8planner, Assetsware, Dentallink dan ComplainBos." },
-    "zh": { "t": "我们的产品 | Phisoft 自研软件", "d": "源自真实客户项目的产品——FeeCollec、QueueBos、8planner、Assetsware、Dentallink 与 ComplainBos。" }
+    "en": { "t": "Our Products | Software Built by Phisoft", "d": "Products drawn from real client delivery — KertasDMS, ComplainBos, QueueBos, TicketBos, 8planner, Assetsware, Dentallink and FeeCollec." },
+    "ms": { "t": "Produk Kami | Perisian Dibina oleh Phisoft", "d": "Produk daripada projek pelanggan sebenar — KertasDMS, ComplainBos, QueueBos, TicketBos, 8planner, Assetsware, Dentallink dan FeeCollec." },
+    "zh": { "t": "我们的产品 | Phisoft 自研软件", "d": "源自真实客户项目的产品——KertasDMS、ComplainBos、QueueBos、TicketBos、8planner、Assetsware、Dentallink 与 FeeCollec。" }
   },
   "solutions/industries.html": {
     "en": { "t": "Solutions by Industry | Phisoft Malaysia", "d": "How Phisoft applies websites, apps, integration and AI across education, retail, property, logistics and the public sector." },
@@ -86,9 +86,9 @@
     "zh": { "t": "按行业划分的解决方案 | Phisoft", "d": "Phisoft 如何将网站、应用、集成与 AI 应用于教育、零售、地产、物流与公共领域。" }
   },
   "case-studies.html": {
-    "en": { "t": "Case Studies | Websites, Apps & Systems | Phisoft", "d": "See what Phisoft has built — websites, mobile apps, integrations and AI for organisations across Sabah and Malaysia." },
-    "ms": { "t": "Kajian Kes | Laman Web, Aplikasi & Sistem | Phisoft", "d": "Lihat apa yang telah dibina Phisoft — laman web, aplikasi, integrasi dan AI untuk organisasi di Sabah dan Malaysia." },
-    "zh": { "t": "案例研究 | 网站、应用与系统 | Phisoft", "d": "了解 Phisoft 的项目——为沙巴与马来西亚机构打造的网站、移动应用、集成与 AI。" }
+    "en": { "t": "Product Proof & Delivery Patterns | Phisoft Malaysia", "d": "Products proven in production and delivery patterns for integrating, automating, modernising and extending business systems." },
+    "ms": { "t": "Bukti Produk & Corak Penyampaian | Phisoft", "d": "Produk yang terbukti dalam produksi dan corak penyampaian untuk integrasi, automasi, pemodenan dan pengembangan sistem perniagaan." },
+    "zh": { "t": "产品实证与交付模式 | Phisoft 马来西亚", "d": "已在生产环境验证的产品，以及集成、自动化、现代化与扩展业务系统的交付模式。" }
   },
   "insights.html": {
     "en": { "t": "Insights | Practical Software and AI Guides | Phisoft", "d": "Plain-language guides on websites, custom software, ERP, AI and outsourcing for Malaysian business owners and managers." },
@@ -121,9 +121,9 @@
     "zh": { "t": "按需专家能力 | 数据、AI、移动 | Phisoft", "d": "为现有团队补充数据、AI、移动、集成、DevOps 或物联网方面的专项能力。" }
   },
   "application-maintenance.html": {
-    "en": { "t": "Application Maintenance & Support Malaysia | Phisoft", "d": "Keep important applications healthy — troubleshooting, upgrades, security patches and support from a team that knows the system." },
-    "ms": { "t": "Penyelenggaraan & Sokongan Aplikasi | Phisoft", "d": "Pastikan aplikasi penting sentiasa sihat — penyelesaian masalah, naik taraf, tampalan keselamatan dan sokongan." },
-    "zh": { "t": "应用维护与支持 马来西亚 | Phisoft", "d": "让关键应用保持健康——故障排查、升级、安全补丁与持续支持。" }
+    "en": { "t": "App Review and Maintenance for Existing Apps | Phisoft", "d": "Review and maintain existing apps, including AI-generated and vibe-coded builds — security, fixes, hosting, backups and ongoing support." },
+    "ms": { "t": "Semakan dan Penyelenggaraan Aplikasi Sedia Ada | Phisoft", "d": "Semak dan selenggara aplikasi sedia ada, termasuk binaan AI dan vibe-coded — keselamatan, pembaikan, hosting, sandaran dan sokongan berterusan." },
+    "zh": { "t": "现有应用审查与维护 | Phisoft", "d": "审查并维护现有应用，包括 AI 生成与 vibe-coded 构建——安全、修复、托管、备份与持续支持。" }
   },
   "innovation-rd.html": {
     "en": { "t": "R&D, Prototypes & Proofs of Concept | Phisoft", "d": "Test a new idea before committing to a full build — research, prototypes and validation with a Malaysian engineering team." },

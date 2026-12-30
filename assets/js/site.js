@@ -101,6 +101,7 @@
         var response = await fetch(form.action, { method: 'POST', body: new FormData(form) });
         if (!response.ok) throw new Error('Request failed');
         form.reset();
+        form.dispatchEvent(new CustomEvent('phisoft:form-reset'));
         if (typeof turnstile !== 'undefined') turnstile.reset();
         setStatus('text-success', form.dataset.success);
       } catch (error) {
